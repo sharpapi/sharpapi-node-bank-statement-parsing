@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-bank-statement-parsing",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SharpAPI.com Node.js SDK for turning bank statements (PDF, scans, CSV) into categorized JSON transactions",
   "main": "src/index.js",
   "scripts": {
