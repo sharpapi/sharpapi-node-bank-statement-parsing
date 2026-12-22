@@ -1,0 +1,47 @@
+{
+  "name": "@sharpapi/sharpapi-node-bank-statement-parsing",
+  "version": "1.0.0",
+  "description": "SharpAPI.com Node.js SDK for turning bank statements (PDF, scans, CSV) into categorized JSON transactions",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "release": "release-it"
+  },
+  "keywords": [
+    "sharpapi",
+    "ai-powered",
+    "api",
+    "ai api",
+    "bank statement",
+    "bank statement parser",
+    "transactions",
+    "accounting",
+    "bookkeeping",
+    "finance",
+    "ocr",
+    "csv",
+    "reconciliation"
+  ],
+  "author": "Dawid Makowski <contact@sharpapi.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sharpapi/sharpapi-node-bank-statement-parsing.git"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "@sharpapi/sharpapi-node-core": "^1.4.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "release-it": "^21.3.0"
+  }
+}
