@@ -7,6 +7,8 @@
 
 Turn a PDF, scan, photo or CSV bank statement into categorized transactions with a balance check. Powered by [SharpAPI](https://sharpapi.com/).
 
+Learn more about the [Bank Statement Parser API](https://sharpapi.com/en/catalog/ai/accounting-finance/bank-statement-parser) on SharpAPI.com.
+
 ## Installation
 
 ```bash
@@ -62,6 +64,7 @@ API errors throw `SharpApiError` (exported by this package) with `statusCode` an
 
 - Endpoint: `POST /finance/parse_bank_statement`
 - [Issues](https://github.com/sharpapi/sharpapi-node-bank-statement-parsing/issues) · contact@sharpapi.com
+- Related APIs: [Invoice Parsing API](https://sharpapi.com/en/catalog/ai/accounting-finance/invoice-parser) · [Resume/CV Parsing API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing) · [Document Translation API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/document-translator)
 
 ## License
 
